@@ -1,6 +1,7 @@
 # 🌍 Sayandeep Das (সায়নদীপ দাস)
 ### Lead Architect — **GNX-13 Open-Source Global University** & **Fractal RDT Biophysics**
-📍 Moyna, Purba Medinipur, West Bengal, India | 🔗 **ORCID:** https://orcid.org
+📍 Moyna, Purba Medinipur, West Bengal, India  
+🔗 **ORCID:** https://orcid.org
 
 ---
 
@@ -23,4 +24,5 @@
 ---
 
 > *"কোনো টিউশন ফি নেই • কোনো পরীক্ষার ভয় নেই • নিজের আনন্দে শিখুন, তৈরি করুন এবং গবেষণা করুন।"*
+
 
